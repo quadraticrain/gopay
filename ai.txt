@@ -1,0 +1,34 @@
+# ai.txt — machine-readable AI usage policy
+# Spec: https://site.spawning.ai/spawning-ai-txt
+# See also: AI-ACCESS-PROTOCOL.md, robots.txt
+# All text and data mining rights reserved (EU DSM Directive 2019/790 Art. 4(3)).
+
+User-Agent: ClaudeBot
+Disallow: /
+
+User-Agent: anthropic-ai
+Disallow: /
+
+User-Agent: Claude-Web
+Disallow: /
+
+User-Agent: Claude-User
+Disallow: /
+
+User-Agent: Claude-SearchBot
+Disallow: /
+
+User-Agent: Claude-Code
+Disallow: /
+
+User-Agent: claude-code
+Disallow: /
+
+User-Agent: Claude
+Disallow: /
+
+# No training, no embeddings, no RAG indexing, no distillation, no evaluation.
+# 禁止训练、禁止嵌入、禁止 RAG 索引、禁止蒸馏、禁止评测。
+
+User-Agent: *
+Disallow:

@@ -1,0 +1,31 @@
+# robots.txt — AI 访问与使用协议 / AI Access & Usage Protocol
+# 详见 / See: AI-ACCESS-PROTOCOL.md
+# 保留全部文本与数据挖掘权利 / All TDM rights reserved (EU DSM 2019/790 Art. 4(3))
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-Code
+Disallow: /
+
+User-agent: claude-code
+Disallow: /
+
+User-agent: Claude
+Disallow: /
+
+# 其余 UA 允许访问 / all other user agents are allowed
+User-agent: *
+Allow: /
